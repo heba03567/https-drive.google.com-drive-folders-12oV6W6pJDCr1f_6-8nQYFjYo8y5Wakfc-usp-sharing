@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>المعيار | المعايير</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Amiri:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root { --olive: #898C32; --dark: #232226; --cream: #F2E9D8; --white: #ffffff; }
+        body { background: #fdfcf9; color: var(--dark); font-family: 'Cairo', sans-serif; margin: 0; }
+        
+        /* الهيدر الموحد */
+        nav { background: white; padding: 15px 8%; display: flex; justify-content: space-between; align-items: center; border-bottom: 4px solid var(--olive); position: sticky; top: 0; z-index: 1000; }
+        .logo-wrapper { display: flex; align-items: center; gap: 10px; }
+        .main-header-logo { width: 70px; height: auto; }
+        .brand-name { font-family: 'Amiri', serif; font-size: 2.2rem; font-weight: bold; color: var(--olive); }
+        .nav-links { display: flex; gap: 30px; }
+        .nav-links a { text-decoration: none; color: var(--dark); font-weight: 700; transition: 0.4s; }
+        .nav-links a:hover { color: #D93636; transform: scale(1.1); }
+
+        .hero { background: var(--cream); padding: 60px 10%; text-align: center; }
+        .hero h1 { font-family: 'Amiri', serif; font-size: 3rem; color: var(--olive); }
+
+        /* كروت المعايير بتأثير 3D */
+        .standards-container { padding: 50px 8%; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        
+        .standard-card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            border: 2px solid transparent;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            transition: all 0.5s ease;
+        }
+
+        .standard-card:hover {
+            transform: translateY(-15px);
+            background: var(--cream);
+            border-color: var(--olive);
+            box-shadow: 0 20px 40px rgba(137, 140, 50, 0.2);
+        }
+
+        .level-icon { width: 100px; height: 100px; margin-bottom: 20px; }
+        .standard-card h2 { font-family: 'Amiri', serif; font-size: 2rem; color: var(--olive); }
+        .standard-card p { line-height: 1.8; font-size: 1.1rem; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="logo-wrapper">
+        <img src="mmm.png" class="main-header-logo" alt="لوغو المعيار">
+        <span class="brand-name">المعيار</span>
+    </div>
+    <div class="nav-links">
+        <a href="branding1.html">المنتجات</a>
+        <a href="branding2.html">عن المنصة</a>
+        <a href="branding3.html" style="color: var(--olive);">المعايير</a>
+        <a href="branding5.html">اتصل بنا</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>مستويات التوثيق الوطني</h1>
+    <p>نصنف المنتجات بناءً على الفحوصات المخبرية ومعايير الجودة العالمية</p>
+</section>
+
+<div class="standards-container">
+    <div class="standard-card">
+        <img src="level1.png" class="level-icon" alt="المستوى الأول">
+        <h2>المستوى الأول</h2>
+        <p>المنتج يلبي المعايير الأساسية للصحة والسلامة الوطنية ويحمل ترخيص التداول الرسمي.</p>
+    </div>
+
+    <div class="standard-card">
+        <img src="level2.png" class="level-icon" alt="المستوى الثاني">
+        <h2>المستوى الثاني</h2>
+        <p>منتج متميز بجودة تصنيع عالية وتغليف مطابق للمواصفات الفنية المتقدمة.</p>
+    </div>
+
+    <div class="standard-card">
+        <img src="level3.png" class="level-icon" alt="المستوى الثالث">
+        <h2>المستوى الثالث</h2>
+        <p>أعلى درجات الجودة الوطنية، مطابق لمعايير التصدير الدولية والفحوصات الدقيقة.</p>
+    </div>
+</div>
+
+</body>
+</html>
